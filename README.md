@@ -139,3 +139,7 @@ Python · Pandas · NumPy · SQL · Data Cleaning · Data Profiling · Data Qual
 
 **Sajid Manzoor**  
 [GitHub profile](https://github.com/sajidmanzoor730)
+
+## Reconciliation review
+
+Compare raw and curated row counts alongside issue logs. When KPI totals differ, isolate the affected business rule and reconcile the underlying records before accepting the aggregate.
