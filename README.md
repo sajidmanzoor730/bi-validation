@@ -143,3 +143,5 @@ Python · Pandas · NumPy · SQL · Data Cleaning · Data Profiling · Data Qual
 ## Reconciliation review
 
 Compare raw and curated row counts alongside issue logs. When KPI totals differ, isolate the affected business rule and reconcile the underlying records before accepting the aggregate.
+
+**Verification checklist:** Reconcile totals at the same aggregation grain; test null values, duplicate keys and filters before comparing dashboard outputs.
